@@ -29,15 +29,12 @@ I care about readable services, careful query performance, and data that stays c
 ## Experience
 
 **Software Engineer** · Quartoloom Solutions  
-Pune, Maharashtra · Sep 2024 – Present
+Pune, Maharashtra · Jun 2023 – Present
 
 - Develop and maintain applications with Python, Django, and VB.NET.
 - Build and enhance business applications on Mendix.
 - Work with ASP.NET on backend and web features.
 - Collaborate with cross-functional teams on scalable logistics and supply chain software.
-
-**Software Engineer** · APSIS  
-Pune, Maharashtra · Jun 2023 – Aug 2024
 
 ---
 
